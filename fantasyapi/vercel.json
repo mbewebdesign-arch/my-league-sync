@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/espn-league.js": {
+      "maxDuration": 10
+    }
+  }
+}
